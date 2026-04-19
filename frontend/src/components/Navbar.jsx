@@ -58,7 +58,7 @@ const Navbar = () => {
   return (
     <header className="fixed-nav-bar w-nav">
       <nav className="max-w-screen-2xl mx-auto px-4 flex justify-between items-center">
-        <ul className="nav__links">
+        {/* <ul className="nav__links">
           <li className="link">
             <Link to="/">Home</Link>
           </li>
@@ -71,7 +71,7 @@ const Navbar = () => {
           <li className="link">
             <Link to="/contect">contact</Link>
           </li>
-        </ul>
+        </ul> */}
         <div className="nav__logo">
           <Link to="/">Marlin</Link>
         </div>

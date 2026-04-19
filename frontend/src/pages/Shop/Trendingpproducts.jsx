@@ -30,11 +30,11 @@ function Trendingpproducts() {
 
   return (
     <section className="section__continer product__container">
-      <h2 className="section__header">Trending Products</h2>
-      <p className="section__subheader mb-12">
+      <h2 className="section__header">WEBSITES:</h2>
+      {/* <p className="section__subheader mb-12">
         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi dolorem
         accusantium nostrum nemo a voluptas sequi quas totam ratione quaerat.
-      </p>
+      </p> */}
       <div className=" m-5 mt-12">
         <Productcard products={products.slice(0, visbleProducts)} />
       </div>

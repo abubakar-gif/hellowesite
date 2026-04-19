@@ -10,8 +10,8 @@ import instimg6 from "../assets/instagram-6.jpg"
 function Footer() {
   return (
 <>
-<footer className='section__container footer__container'>
-<div className='footer__col'>
+{/* <footer className='section__container footer__container'> */}
+{/* <div className='footer__col'>
 <h4>CONTACT INFO</h4>
 <p>
   <span><i className="ri-map-pin-2-fill"></i></span>
@@ -55,12 +55,13 @@ function Footer() {
   <img src={instimg5} alt="" />
   <img src={instimg6} alt="" />
   </div>
-</div>
+</div> */}
 
+
+{/* </footer> */}
 <div className='footer__bar'>
   coright @ 2025 web by noormalin . All rights reserved.
 </div>
-</footer>
 </>
   )
 }

@@ -8,7 +8,7 @@ import ShopPage from "../pages/Shop/ShopPage";
 import SingleProduct from "../pages/Shop/Productdetails/SingleProduct";
 import Login from "../components/Login";
 import Register from "../components/Register";
-import PymentPage from "../pages/pyment/PaymentPage/PymentPage";
+// import PymentPage from "../pages/pyment/PaymentPage/PymentPage";
 
 const router = createBrowserRouter([
   {
