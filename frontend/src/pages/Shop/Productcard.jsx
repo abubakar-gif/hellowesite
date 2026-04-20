@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import RattingStars from "../../components/RattingStars";
+// import RattingStars from "../../components/RattingStars";
 import {useDispatch} from 'react-redux'
 import { addToCart } from "../../redux/features/counter/counterSlice";
 
@@ -45,7 +45,7 @@ console.log(products)
               ${product.price}{" "}
               {product?.oldPrice ? <s>{product?.oldPrice}</s> : null}
             </p>
-            <RattingStars rating={product.rating} />
+            {/* <RattingStars rating={product.rating} /> */}
           </div>
         </div>
       ))}

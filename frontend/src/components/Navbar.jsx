@@ -77,6 +77,11 @@ const Navbar = () => {
         </div>
         <div className="nav__icons relative">
           <span>
+            <a href="https://www.youtube.com/">
+              <i className="ri-youtube-fill"></i>
+            </a>
+          </span>
+          <span>
             <Link to="/search">
               <i className="ri-search-line"></i>
             </Link>
