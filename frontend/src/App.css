@@ -124,6 +124,9 @@ nav {
 .nav__icons span a:hover {
   color: var(--primary-color);
 }
+.nav__icon span a:hover {
+  color: var(--primary-color);
+}
 
 .header__container {
   min-height: 650px;

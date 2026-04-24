@@ -54,14 +54,16 @@ function SingleProduct() {
           <div className="  md:w-1/2 w-full">
             <h3 className="text-2xl font-semibold mb-4 ">
               {SingleProduct?.name}{" "}
-            </h3>
-            <div className="flex mb-4">
-              <span className="flex ml-3 pl-3 py-2 border-l-2 border-gray-200 space-x-2s">
+                 <span className="nav__icon">
+              <span className="  ml-3 pl-3 py-2 border-l-2 space-x-2s">
                 <a href="https://www.youtube.com/">
                   <i className="ri-youtube-fill"></i>
                 </a>
               </span>
-            </div>
+            </span>
+            </h3>
+         
+            <div className=" mb-4"></div>
             <p className="text-xl text-primary mb-4">
               ${SingleProduct.price}
               {SingleProduct?.oldPrice && (
