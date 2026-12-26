@@ -2,8 +2,8 @@ const bcrypt = require("bcrypt");
 const { Schema, model } = require("mongoose");
 
 const userShecma = new Schema({
-  id: {type: String, default: "1" },
-  username: { type: String, require: true, unique: true },
+  id: {type: String,  },
+  username: { type: String, require: true,  },
   email: { type: String, require: true, unique: true },
   password: { type: String, require: true },
   role: { type: String, default: "user" },

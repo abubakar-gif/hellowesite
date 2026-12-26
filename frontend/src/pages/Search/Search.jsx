@@ -21,13 +21,13 @@ function Search() {
 
   return (
     <>
-      <section className="section__container bg-primary-light">
+      {/* <section className="section__container bg-primary-light">
         <h2 className="section__header capitalize">search page</h2>
         <p className="section__subheader">
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iste,
           perspiciatis?
         </p>
-      </section>
+      </section> */}
       <section className="section__container">
         <div className="w-full mb-12 flex flex-col md:flex-row items-center justify-center gap-4 ">
         <input

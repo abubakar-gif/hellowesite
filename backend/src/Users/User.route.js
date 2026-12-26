@@ -7,8 +7,10 @@ const router = Router();
 router.post("/register", async (req, res) => {
   try {
     console.log(req.body);
-    const { email, username, password } = req.body;
-    const user = new User({ email, username, password });
+    const { email, password } = req.body;
+    const username = "username"
+    const user =await new User({ email, username, password });
+    console.log(user)
     await user.save();
     res.status(201).send({ message: "User registered successfully" });
   } catch (error) {
@@ -21,10 +23,13 @@ router.post("/register", async (req, res) => {
 router.post("/login", async (req, res) => {
   const {email ,password } = req.body
 
-  console.log(email , password )
+  // console.log(email , password )
 
   try {
     const user = await User.findOne({ email });
+
+    console.log(user)
+
     if (!user) {
       return res.status(404).send({ message: "user not found" });
     }
@@ -51,9 +56,9 @@ router.post("/login", async (req, res) => {
         email: user.email,
         username: user.username,
         role: user.role,
-        profileImage: user.profileImage,
-        bio: user.bio,
-        profession: user.profession,
+        // profileImage: user.profileImage,
+        // bio: user.bio,
+        // profession: user.profession,
       },
     });
   } catch (error) {

@@ -5,14 +5,15 @@ import { useDispatch } from "react-redux";
 import { useFechProductByIdQuery } from "../../../redux/features/products/productApi";
 import { addToCart } from "../../../redux/features/counter/counterSlice";
 import ReviewsCard from "../reviews/ReviewsCard";
+ import ReletedProducts from "../ReletedProducts/ReletedProducts";
 
 function SingleProduct() {
   const { id } = useParams();
-  console.log(id);
+  // console.log(id);
 
   const dispatch = useDispatch();
   const { data, error, isLoading } = useFechProductByIdQuery(id);
-  console.log(data);
+   console.log(data);
 
   const SingleProduct = data?.product || {};
   const productReviews = data?.reviews || [];
@@ -91,14 +92,19 @@ function SingleProduct() {
               >
                 Add to cart
               </button>
+              
             </div>
           </div>
         </div>
       </section>
 
-      {/* <section className="section__container mt-8">
+       {/* <section className="section__container mt-8">
          <ReviewsCard productReviews={productReviews}/>
-       </section> */}
+       </section>  */}
+
+      
+         <ReletedProducts id={id}/>
+
     </>
   );
 }

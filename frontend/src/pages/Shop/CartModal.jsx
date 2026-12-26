@@ -68,7 +68,7 @@ function CartModal({ products, isOpen, onClose }) {
                       </p>
                     </div>
                     <div className="flex flex-row md:justify-start justify-end items-center mt-2 ">
-                      <button
+                      {/* <button
                         onClick={() => handleQuantity("decrement", item._id)}
                         className="size-6 flex items-center justify-center px-1.5 rounded-full bg-grey-200 text-grey-700 hover:bg-primary hover:text-white ml-8"
                       >
@@ -82,7 +82,7 @@ function CartModal({ products, isOpen, onClose }) {
                         className="size-6 flex items-center justify-center px-1.5 rounded-full bg-grey-200 text-grey-700 hover:bg-primary hover:text-white "
                       >
                         +
-                      </button>
+                      </button> */}
                       <div className="ml-5">
                         <button onClick={(e)=> handleRemoveButton(e,item._id)} className="text-red-500 hover:text-red-800 mr-4 ">
                           Remove

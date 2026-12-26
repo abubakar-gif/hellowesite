@@ -16,7 +16,7 @@ console.log(products)
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-      {products.map((product, i) => (
+      {products?.map((product, i) => (
         
         <div key={i} className="product__card">
           <div className="relative">
